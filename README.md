@@ -1,10 +1,10 @@
 # Hi, I'm Ibukun Sofoluwe! 👋
 
-### Aspiring Data Analyst | Excel | SQL | Power BI | Python
+### Data Analyst | Excel | SQL | Power BI | Python
 
 Welcome to my GitHub profile!
 
-I'm an aspiring Data Analyst passionate about working with data, uncovering meaningful insights, and transforming raw datasets into actionable information that supports better business decisions.
+I'm a Data Analyst passionate about working with data, uncovering meaningful insights, and transforming raw datasets into actionable information that supports better business decisions.
 
 My interest in data analytics comes from my curiosity about how data can be used to understand problems, identify patterns, measure performance, and tell meaningful stories. I enjoy exploring datasets, asking questions, identifying trends, and using analytical tools to turn complex information into clear and understandable insights.
 
